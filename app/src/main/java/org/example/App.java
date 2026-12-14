@@ -4,11 +4,19 @@
 package org.example;
 
 public class App {
-    public String getGreeting() {
-        return "Hello World!";
+    public static void main(String[] args)
+    {
+        DataAnalyzer data = new DataAnalyzer();
+        int[] numbers = {5, 1, 6, 8, 2, 34, -4, 0, 3};
+        System.out.println(data.maximumUsingForLoop(numbers));
+        System.out.println(data.minimumUsingForLoop(numbers));
+        System.out.println(data.sumUsingForLoop(numbers));
+        System.out.println(data.averageUsingForLoop(numbers));
+        System.out.println(data.maximumUsingStream(numbers));
+        System.out.println(data.minimumUsingStream(numbers));
+        System.out.println(data.sumUsingStream(numbers));
+        System.out.println(data.averageUsingStream(numbers));
+
     }
 
-    public static void main(String[] args) {
-        System.out.println(new App().getGreeting());
-    }
 }
